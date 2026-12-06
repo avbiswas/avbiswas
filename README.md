@@ -23,6 +23,7 @@
 | [fast-rlm](https://github.com/avbiswas/fast-rlm) | Recursive Language Models implementation |
 | [finetuning_recipes](https://github.com/avbiswas/finetuning_recipes) | Fine-tuning recipes for LLMs |
 | [bev-train](https://github.com/avbiswas/bev-train) | Jev-like decision models from Qwen3 with choice-order invariance |
+| [dit-world-models](https://github.com/avbiswas/diffusion-world-models) | Diffusion Transformers, World Models on GTA-6 video datasets |
 | [neural-code](https://github.com/avbiswas/neural-code) | Harness engineering from scratch |
 | [text-albumentations](https://github.com/avbiswas/text-albumentations) | Instruction tuning dataset generation |
 | [context-engineering-dspy](https://github.com/avbiswas/context-engineering-dspy) | Context Engineering Course with DSPy |
